@@ -1,0 +1,14 @@
+{
+  "name": "pi-node-port-test",
+  "version": "1.0.0",
+  "description": "Minimal port-reachability test container for Pi Node Desktop (PI-14302).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

@@ -1,1 +1,1 @@
-docker run --name pi-node-port-test --env PORTS="31400,31401,31402,31403,31404,31405,31406,31407,31408,31409" -p 31400-31409:31400-31409 -p 8080:8080 pi-node-port-test
+docker run --name pi-node-port-test -p 31400-31409:31400-31409 pi-node-port-test
